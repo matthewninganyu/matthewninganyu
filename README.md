@@ -41,42 +41,6 @@ My engineering style is practical and systems-minded: I like turning ambiguous t
 
 ---
 
-## 🏆 Competitive Programming & Achievements
-
-<table>
-  <tr>
-    <td width="50%">
-      <h3>Engineering Achievements</h3>
-      <ul>
-        <li>Built and shipped an end-to-end IoT property monitoring platform at <strong>HavenIQ</strong> across <strong>9 pilot properties</strong>.</li>
-        <li>Developed telemetry ML systems achieving up to <strong>R2 = 0.954</strong> on validation for HVAC confidence prediction.</li>
-        <li>Processed <strong>12,709</strong> training readings and <strong>9,909</strong> sliding-window samples for HVAC model training.</li>
-        <li>Built a public Dockerized music-transposition app deployed on <strong>Hugging Face Spaces</strong>.</li>
-        <li>Implemented a <strong>2.97M-parameter</strong> AlphaZero-style Othello engine with neural-guided MCTS.</li>
-      </ul>
-    </td>
-    <td width="50%">
-      <h3>Problem-Solving Signals</h3>
-      <ul>
-        <li>Primary competitive focus: algorithmic ML, systems design, backend architecture, and applied AI projects.</li>
-        <li>Strong foundations in <strong>Python</strong>, <strong>C++</strong>, <strong>SQL</strong>, data structures, numerical computing, and model evaluation.</li>
-        <li>Hands-on embedded systems experience through an autonomous Firefighter Bot with custom PCB design and sensor calibration.</li>
-        <li>Competitive profiles are centralized through GitHub and LinkedIn while project artifacts remain public and reviewable.</li>
-      </ul>
-    </td>
-  </tr>
-</table>
-
-<p align="center">
-  <a href="https://leetcode.com/"><img src="https://img.shields.io/badge/LeetCode-Algorithmic%20Practice-ffa116?style=for-the-badge&logo=leetcode&logoColor=1a1b26&labelColor=1a1b26" alt="LeetCode" /></a>
-  <a href="https://www.codechef.com/"><img src="https://img.shields.io/badge/CodeChef-Problem%20Solving-5b4638?style=for-the-badge&logo=codechef&logoColor=white&labelColor=1a1b26" alt="CodeChef" /></a>
-  <a href="https://www.geeksforgeeks.org/"><img src="https://img.shields.io/badge/GeeksforGeeks-CS%20Foundations-2f8d46?style=for-the-badge&logo=geeksforgeeks&logoColor=white&labelColor=1a1b26" alt="GeeksforGeeks" /></a>
-  <a href="https://www.hackerrank.com/"><img src="https://img.shields.io/badge/HackerRank-Coding%20Practice-00ea64?style=for-the-badge&logo=hackerrank&logoColor=1a1b26&labelColor=1a1b26" alt="HackerRank" /></a>
-  <a href="https://codeforces.com/"><img src="https://img.shields.io/badge/Codeforces-Algorithms-445f9d?style=for-the-badge&logo=codeforces&logoColor=white&labelColor=1a1b26" alt="Codeforces" /></a>
-</p>
-
----
-
 ## 💼 Featured Projects
 
 ### Project Portfolio Matrix
