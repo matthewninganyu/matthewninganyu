@@ -5,9 +5,6 @@
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Space+Grotesk&weight=700&size=24&duration=2600&pause=700&color=7AA2F7&center=true&vCenter=true&width=980&lines=Building+production-grade+AI%2C+backend%2C+and+data+systems;FastAPI+%2B+PyTorch+%2B+Qdrant+%2B+Docker+%2B+AWS;University+of+Waterloo+Computer+Engineering;RAG+systems%2C+ML+pipelines%2C+self-play+RL%2C+and+cloud-native+products)](https://git.io/typing-svg)
 
 <p>
-  <img src="https://komarev.com/ghpvc/?username=matthewninganyu&label=Profile%20views&color=7aa2f7&style=for-the-badge" alt="Profile views" />
-  <img src="https://img.shields.io/github/followers/matthewninganyu?label=Followers&style=for-the-badge&color=bb9af7&labelColor=1a1b26" alt="GitHub followers" />
-  <img src="https://img.shields.io/github/stars/matthewninganyu?affiliations=OWNER%2CCOLLABORATOR&style=for-the-badge&color=9ece6a&labelColor=1a1b26" alt="GitHub stars" />
   <img src="https://img.shields.io/badge/Open%20to-Software%20Engineering%20Internships-f7768e?style=for-the-badge&labelColor=1a1b26" alt="Open to software engineering internships" />
 </p>
 
