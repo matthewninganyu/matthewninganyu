@@ -15,7 +15,7 @@
   <a href="mailto:mnyu@uwaterloo.ca"><img src="https://img.shields.io/badge/Email-mnyu%40uwaterloo.ca-7aa2f7?style=for-the-badge&logo=gmail&logoColor=c0caf5&labelColor=1a1b26" alt="Email" /></a>
   <a href="https://www.linkedin.com/in/matthew-yu-72019839b/"><img src="https://img.shields.io/badge/LinkedIn-Matthew%20Yu-0a66c2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=1a1b26" alt="LinkedIn" /></a>
   <a href="https://github.com/matthewninganyu"><img src="https://img.shields.io/badge/GitHub-matthewninganyu-bb9af7?style=for-the-badge&logo=github&logoColor=c0caf5&labelColor=1a1b26" alt="GitHub" /></a>
-  <a href="https://github.com/matthewninganyu/Matthew-Yu-Website"><img src="https://img.shields.io/badge/Portfolio-Matthew%20Yu%20Website-9ece6a?style=for-the-badge&logo=vercel&logoColor=1a1b26&labelColor=1a1b26" alt="Portfolio repository" /></a>
+  <a href="https://matthewyu.me"><img src="https://img.shields.io/badge/Portfolio-matthewyu.me-9ece6a?style=for-the-badge&logo=vercel&logoColor=1a1b26&labelColor=1a1b26" alt="Portfolio website" /></a>
 </p>
 
 <sub><strong>Computer Engineering @ University of Waterloo</strong> - building AI systems, data infrastructure, and backend products that move from prototype to deployment.</sub>
@@ -285,14 +285,14 @@ My engineering style is practical and systems-minded: I like turning ambiguous t
 | **Email** | [mnyu@uwaterloo.ca](mailto:mnyu@uwaterloo.ca) |
 | **LinkedIn** | [linkedin.com/in/matthew-yu-72019839b](https://www.linkedin.com/in/matthew-yu-72019839b/) |
 | **GitHub** | [github.com/matthewninganyu](https://github.com/matthewninganyu) |
-| **Portfolio** | [Matthew-Yu-Website](https://github.com/matthewninganyu/Matthew-Yu-Website) |
+| **Portfolio** | [matthewyu.me](https://matthewyu.me) |
 | **ScoreShift Live App** | [mahu454-scoreshift.hf.space](https://mahu454-scoreshift.hf.space) |
 
 <p>
   <a href="mailto:mnyu@uwaterloo.ca"><img src="https://img.shields.io/badge/Email-Contact%20Matthew-7aa2f7?style=for-the-badge&logo=gmail&logoColor=c0caf5&labelColor=1a1b26" alt="Email Matthew" /></a>
   <a href="https://www.linkedin.com/in/matthew-yu-72019839b/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0a66c2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=1a1b26" alt="LinkedIn" /></a>
   <a href="https://github.com/matthewninganyu"><img src="https://img.shields.io/badge/GitHub-Follow-bb9af7?style=for-the-badge&logo=github&logoColor=c0caf5&labelColor=1a1b26" alt="GitHub" /></a>
-  <a href="https://github.com/matthewninganyu/Matthew-Yu-Website"><img src="https://img.shields.io/badge/Portfolio-View%20Source-9ece6a?style=for-the-badge&logo=githubpages&logoColor=1a1b26&labelColor=1a1b26" alt="Portfolio" /></a>
+  <a href="https://matthewyu.me"><img src="https://img.shields.io/badge/Portfolio-matthewyu.me-9ece6a?style=for-the-badge&logo=vercel&logoColor=1a1b26&labelColor=1a1b26" alt="Portfolio" /></a>
   <a href="https://leetcode.com/"><img src="https://img.shields.io/badge/LeetCode-Practice-ffa116?style=for-the-badge&logo=leetcode&logoColor=1a1b26&labelColor=1a1b26" alt="LeetCode" /></a>
   <a href="https://www.codechef.com/"><img src="https://img.shields.io/badge/CodeChef-Practice-5b4638?style=for-the-badge&logo=codechef&logoColor=white&labelColor=1a1b26" alt="CodeChef" /></a>
   <a href="https://www.geeksforgeeks.org/"><img src="https://img.shields.io/badge/GeeksforGeeks-Learning-2f8d46?style=for-the-badge&logo=geeksforgeeks&logoColor=white&labelColor=1a1b26" alt="GeeksforGeeks" /></a>
