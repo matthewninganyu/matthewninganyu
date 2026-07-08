@@ -48,8 +48,8 @@ My engineering style is practical and systems-minded: I like turning ambiguous t
 | Project | Business Problem | Architecture | Production Highlights |
 | --- | --- | --- | --- |
 | **[ScoreShift](https://huggingface.co/spaces/Mahu454/scoreshift)** | Musicians need a fast way to transpose printed sheet music without manually rewriting notation. | FastAPI upload service, async OMR jobs, `oemer` recognition, `music21` transposition, Verovio WASM rendering, Docker deployment. | Public Hugging Face Space, mobile photo uploads, MusicXML import, browser PDF/PNG/JPEG export, upload size controls, OMR cache by SHA-256 hash. |
-| **HavenIQ HVAC RAG System** | Operators need actionable explanations for HVAC telemetry anomalies, not raw sensor streams. | FastAPI RAG API, PyTorch encoder, 128-dimensional embeddings, Qdrant Cloud vector retrieval, OpenAI structured explanations. | 1,996 readings converted into 1,611 searchable windows, cosine similarity search, metadata filtering, deterministic fallback explanations, Docker-ready service. |
-| **HavenIQ HVAC Confidence Model** | IoT teams need predictive risk scoring from recent HVAC behavior. | Sliding-window telemetry preprocessing, XGBoost regressor, PyTorch MLP, pandas/NumPy feature engineering, evaluation pipeline. | 12,709 training readings, 9,909 processed windows, XGBoost R2 = 0.949, PyTorch validation R2 = 0.954, model artifact-based inference. |
+| **Homewise AI HVAC RAG System** | Operators need actionable explanations for HVAC telemetry anomalies, not raw sensor streams. | FastAPI RAG API, PyTorch encoder, 128-dimensional embeddings, Qdrant Cloud vector retrieval, OpenAI structured explanations. | 1,996 readings converted into 1,611 searchable windows, cosine similarity search, metadata filtering, deterministic fallback explanations, Docker-ready service. |
+| **Homewise AI HVAC Confidence Model** | IoT teams need predictive risk scoring from recent HVAC behavior. | Sliding-window telemetry preprocessing, XGBoost regressor, PyTorch MLP, pandas/NumPy feature engineering, evaluation pipeline. | 12,709 training readings, 9,909 processed windows, XGBoost R2 = 0.949, PyTorch validation R2 = 0.954, model artifact-based inference. |
 | **AlphaZero-Style Othello Engine** | Build a game-playing agent that improves from self-play without human labels. | `uint64` bitboards, Numba move generation, PyTorch 10-block ResNet, neural-guided MCTS, replay buffer, CUDA inference. | 2,970,823 parameters, 8-way symmetry augmentation, batched GPU leaf evaluation, multiprocessing self-play, checkpoint evaluation. |
 | **Agentic Ecommerce Platform** | Automate commerce operations across orders, suppliers, payment, and fulfillment workflows. | Next.js product surface, Stripe payments, Supabase persistence, marketplace APIs, LangGraph orchestration. | $5K+ revenue platform, SKU mapping, supplier routing, LLM tool-calling, audit logs, human-in-the-loop exception handling. |
 | **Firefighter Bot** | Navigate a maze, detect a candle flame, and activate an extinguishing mechanism autonomously. | ATMEGA328P-PU control board, Parallax distance sensors, QSD123 IR detection, SN754410NE motor driver, TIP120 fan switching. | Custom TraxMaker PCB boards, soldered circuits, 15 cm x 15 cm x 21 cm triple-layer chassis, line detection, wall-following logic, power stabilization. |
@@ -66,7 +66,7 @@ My engineering style is practical and systems-minded: I like turning ambiguous t
       <p><strong>Engineering challenge:</strong> Coordinating CPU-heavy OMR with browser-side rendering while keeping the UX usable on mobile uploads.</p>
     </td>
     <td width="50%">
-      <h3>HavenIQ HVAC RAG - Telemetry Explainer</h3>
+      <h3>Homewise AI HVAC RAG - Telemetry Explainer</h3>
       <p><strong>Stack:</strong> Python, FastAPI, PyTorch, Qdrant Cloud, OpenAI API, Docker, Pytest</p>
       <p><strong>Architecture:</strong> 8-reading telemetry window -> feature tensor -> PyTorch encoder -> Qdrant retrieval -> grounded JSON explanation.</p>
       <p><strong>Scalability:</strong> Vector indexing, metadata payload filters, versioned feature schema, deployable container boundary.</p>
@@ -82,7 +82,7 @@ My engineering style is practical and systems-minded: I like turning ambiguous t
       <p><strong>Engineering challenge:</strong> Making self-play data generation fast enough for iterative model improvement.</p>
     </td>
     <td width="50%">
-      <h3>HavenIQ HVAC Model - Predictive ML</h3>
+      <h3>Homewise AI HVAC Model - Predictive ML</h3>
       <p><strong>Stack:</strong> Python, XGBoost, PyTorch, pandas, NumPy, scikit-learn, CUDA</p>
       <p><strong>Architecture:</strong> Raw CSV telemetry -> grouped time-series windows -> engineered features -> XGBoost/PyTorch regressors -> evaluation.</p>
       <p><strong>Model quality:</strong> XGBoost R2 = 0.949 with 4.576 MAE; PyTorch validation R2 = 0.954 with 4.305 MAE.</p>
@@ -194,7 +194,7 @@ My engineering style is practical and systems-minded: I like turning ambiguous t
 
 | Metric | Signal |
 | --- | --- |
-| **9 pilot properties** | IoT property monitoring platform shipped at HavenIQ |
+| **9 pilot properties** | IoT property monitoring platform shipped at Homewise AI |
 | **12,709 training readings** | HVAC telemetry regression corpus |
 | **9,909 processed windows** | Sliding-window ML training samples |
 | **R2 = 0.954** | PyTorch HVAC model validation performance |
